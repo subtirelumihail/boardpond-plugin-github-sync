@@ -1,0 +1,22 @@
+{
+  "name": "boardpond-plugin-github-sync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Share Boardpond projects through GitHub: stories as issues, notes and board layout as files",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=esm --target=es2022 --outfile=dist/plugin.js",
+    "dev": "esbuild src/main.ts --bundle --format=esm --target=es2022 --outfile=dist/plugin.js --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run build && node scripts/check-manifest.mjs",
+    "e2e": "node test/e2e/two-people.cjs",
+    "fake-github": "node test/fake-github.mjs 4555"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.25.0",
+    "typescript": "~5.9.0",
+    "playwright-core": "^1.66.1"
+  }
+}

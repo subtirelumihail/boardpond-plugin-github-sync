@@ -1,0 +1,10 @@
+{
+  "id": "github-sync",
+  "name": "GitHub Sync",
+  "version": "0.1.0",
+  "description": "Share projects through a GitHub repo: stories become issues (numbers match), epics milestones, sub tasks sub-issues; notes and board layout are files in the repo.",
+  "author": "Boardpond",
+  "icon": "🐙",
+  "main": "dist/plugin.js",
+  "apiVersion": 1
+}
